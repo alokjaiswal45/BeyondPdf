@@ -1,0 +1,4 @@
+google-genai==3.6.1
+PyMuPDF==2.2
+python-dotenv==1.2.4
+Flask>=3.0,<4.0
